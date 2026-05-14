@@ -1561,11 +1561,10 @@ def render_public_trader_workspace():
         f"""
         <div class="trade-band">
             <div class="trade-hero">
-                <div class="trade-kicker">HTS MARKET DESK</div>
-                <div class="trade-title">Publiczny panel alertow cTrader w bardziej traderskim stylu.</div>
+                <div class="trade-kicker">HTS TRADING DESK</div>
+                <div class="trade-title">cTrader alert</div>
                 <div class="trade-sub">
-                    Usunalem legacy gore z dawnym dashboardem i selektorem interwalow.
-                    Zostaje czystszy workspace: alerty, konfiguracja i logi, bez dublowania sekcji.
+                    Jedno miejsce do zarzadzania alertami, konfiguracja aktywow i biezaca diagnostyka systemu.
                 </div>
                 <div class="trade-chip-row">
                     <div class="trade-chip">Aktywa: {len(visible_assets)}</div>
@@ -1705,7 +1704,7 @@ def render_public_trader_workspace():
 
     with tab_config:
         st.markdown('<div class="glass-panel">', unsafe_allow_html=True)
-        st.markdown('<div class="section-title">Konfiguracja</div><div class="section-note">Tylko konfiguracja systemowa, bez powielonego dashboardu i bez dziwnych sekcji legacy.</div>', unsafe_allow_html=True)
+        st.markdown('<div class="section-title">Konfiguracja</div><div class="section-note">Ustawienia systemowe, aktywa, mapowanie nazw i integracje powiadomien.</div>', unsafe_allow_html=True)
 
         cfg_col1, cfg_col2 = st.columns([1.1, 1.9])
         with cfg_col1:
