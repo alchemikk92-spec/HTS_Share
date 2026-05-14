@@ -1,0 +1,378 @@
+[2026-05-14 07:40:04] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7459.71 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7459,71"}
+[2026-05-14 07:40:04] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 07:41:10] 📩 WEBHOOK IN | raw=US30_P | mapped=US30_P | interval=1m | type=BLUE_GHOST | cena=49855.45 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US30_P|TF:1m|Price:49855,45"}
+[2026-05-14 07:41:10] 🧠 DECYZJA | ZABLOKOWANO | asset=US30_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 07:41:31] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29488.76 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29488,76"}
+[2026-05-14 07:41:31] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 07:41:42] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29487.39 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29487,39"}
+[2026-05-14 07:41:42] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 07:41:58] 📩 WEBHOOK IN | raw=US30_P | mapped=US30_P | interval=1m | type=BLUE_MAIN | cena=49854.95 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US30_P|TF:1m|Price:49854,95"}
+[2026-05-14 07:41:58] 🧠 DECYZJA | ZABLOKOWANO | asset=US30_P | interval=1m | type=BLUE_MAIN | reason=alert_disabled
+[2026-05-14 07:42:18] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=RED_GHOST | cena=24177.41 | payload={"text": "HTS_RED_GHOST_TOUCH|GER40_P|TF:1m|Price:24177,41"}
+[2026-05-14 07:42:18] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 07:42:20] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=RED_MAIN | cena=24177.91 | payload={"text": "HTS_RED_MAIN_TOUCH|GER40_P|TF:1m|Price:24177,91"}
+[2026-05-14 07:42:20] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=RED_MAIN | reason=alert_disabled
+[2026-05-14 07:43:20] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_GHOST | cena=7458.43 | payload={"text": "HTS_RED_GHOST_TOUCH|US500_P|TF:1m|Price:7458,43"}
+[2026-05-14 07:43:20] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US500_P | mapped=US500_P | interval=1m | type=RED_GHOST
+[2026-05-14 07:43:22] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_MAIN | cena=7458.18 | payload={"text": "HTS_RED_MAIN_TOUCH|US500_P|TF:1m|Price:7458,18"}
+[2026-05-14 07:43:22] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US500_P | mapped=US500_P | interval=1m | type=RED_MAIN
+[2026-05-14 07:44:29] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7459.56 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7459,56"}
+[2026-05-14 07:44:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 07:45:01] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29486.89 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29486,89"}
+[2026-05-14 07:45:01] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 07:45:01] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24180.91 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24180,91"}
+[2026-05-14 07:45:01] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 07:45:03] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29488.39 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29488,39"}
+[2026-05-14 07:45:04] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7460.57 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7460,57"}
+[2026-05-14 07:45:05] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 07:45:05] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24182.41 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24182,41"}
+[2026-05-14 07:45:05] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_MAIN | reason=alert_disabled
+[2026-05-14 07:47:14] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=BLUE_MAIN
+[2026-05-14 07:47:16] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=RED_MAIN
+[2026-05-14 07:47:20] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=RED_MAIN
+[2026-05-14 07:47:34] 🧠 DECYZJA | Zapisano ustawienia dla BTCUSDT_P | type=BLUE_MAIN
+[2026-05-14 07:47:34] 🧠 DECYZJA | Zapisano ustawienia dla BTCUSDT_P | type=RED_MAIN
+[2026-05-14 07:47:39] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=BLUE_MAIN
+[2026-05-14 07:47:42] 🧠 DECYZJA | Zapisano ustawienia dla BTCUSDT_P | type=BLUE_MAIN
+[2026-05-14 07:47:54] 🧠 DECYZJA | Zapisano ustawienia dla UK100_P | type=BLUE_MAIN
+[2026-05-14 07:47:55] 🧠 DECYZJA | Zapisano ustawienia dla UK100_P | type=BLUE_MAIN
+[2026-05-14 07:47:59] 🧠 DECYZJA | Zapisano ustawienia dla UK100_P | type=RED_MAIN
+[2026-05-14 07:48:01] 🧠 DECYZJA | Zapisano ustawienia dla UK100_P | type=RED_MAIN
+[2026-05-14 07:48:16] 🧠 DECYZJA | Zapisano ustawienia dla US30_P | type=BLUE_MAIN
+[2026-05-14 07:48:29] 🧠 DECYZJA | Zapisano ustawienia dla US500_P | type=BLUE_MAIN
+[2026-05-14 07:48:38] 🧠 DECYZJA | Zapisano ustawienia dla US500_P | type=RED_MAIN
+[2026-05-14 07:48:40] 🧠 DECYZJA | Zapisano ustawienia dla UK100_P | type=RED_MAIN
+[2026-05-14 07:48:42] 🧠 DECYZJA | Zapisano ustawienia dla US500_P | type=RED_MAIN
+[2026-05-14 08:04:00] 📩 WEBHOOK IN | raw=UNKNOWN | mapped=UNKNOWN | interval=UNKNOWN | type=UNKNOWN | cena=Brak | payload={"text": "HTS_CROSS|BTCUSD_P|TF:1m|Price:79822,47"}
+[2026-05-14 08:04:00] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=UNKNOWN | mapped=UNKNOWN | interval=UNKNOWN | type=UNKNOWN
+[2026-05-14 08:13:47] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=BLUE_MAIN
+[2026-05-14 08:13:51] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=BLUE_MAIN
+[2026-05-14 08:13:56] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=BLUE_MAIN
+[2026-05-14 08:14:10] 🧠 DECYZJA | Zapisano ustawienia dla GER40_P | type=BLUE_MAIN
+[2026-05-14 08:21:22] 🧠 DECYZJA | Zapisano GER40_P | BLUE_MAIN | interwał=5m
+[2026-05-14 08:21:25] 🧠 DECYZJA | Zapisano ustawienia aktywa GER40_P | enabled=False
+[2026-05-14 08:21:46] 🧠 DECYZJA | Zapisano ustawienia aktywa GER40_P | enabled=True
+[2026-05-14 08:21:49] 🧠 DECYZJA | Zapisano GER40_P | BLUE_MAIN | interwał=15m
+[2026-05-14 08:22:34] 🧠 DECYZJA | Zapisano GER40_P | BLUE_GHOST | interwał=5m
+[2026-05-14 08:22:37] 🧠 DECYZJA | Zapisano GER40_P | BLUE_GHOST | interwał=5m
+[2026-05-14 08:22:46] 🧠 DECYZJA | Zapisano GER40_P | BLUE_GHOST | interwał=5m
+[2026-05-14 08:22:52] 🧠 DECYZJA | Zapisano GER40_P | BLUE_MAIN | interwał=5m
+[2026-05-14 08:23:08] 🧠 DECYZJA | Zapisano ustawienia aktywa GER40_P | enabled=False
+[2026-05-14 10:28:40] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29519.49 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29519,49"}
+[2026-05-14 10:28:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 10:28:51] 🧠 DECYZJA | Zapisano zbiorczo ustawienia publicznego dashboardu cTrader.
+[2026-05-14 10:30:00] 🧠 DECYZJA | Zapisano zbiorczo ustawienia publicznego dashboardu cTrader.
+[2026-05-14 10:30:08] 🧠 DECYZJA | Zapisano zbiorczo ustawienia publicznego dashboardu cTrader.
+[2026-05-14 10:30:24] 🧠 DECYZJA | Zapisano zbiorczo ustawienia publicznego dashboardu cTrader.
+[2026-05-14 10:30:48] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN | cena=79757.58 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79757,58"}
+[2026-05-14 10:30:48] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST | cena=79757.58 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79757,58"}
+[2026-05-14 10:30:48] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 10:30:48] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 10:30:58] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29529.99 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29529,99"}
+[2026-05-14 10:30:58] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 10:33:40] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29518.49 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29518,49"}
+[2026-05-14 10:33:40] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 10:35:58] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29524.74 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29524,74"}
+[2026-05-14 10:35:58] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 10:37:59] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29509.43 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29509,43"}
+[2026-05-14 10:37:59] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 10:38:23] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29507.43 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29507,43"}
+[2026-05-14 10:38:23] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 10:38:51] 🧠 DECYZJA | Zapisano konfiguracje glowne, motyw, Pushover i mapowanie symboli.
+[2026-05-14 10:41:20] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7469.34 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7469,34"}
+[2026-05-14 10:41:20] 🧠 DECYZJA | NIEZNANY TYP ALERTU | asset=US500_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 10:41:24] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7468.96 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7468,96"}
+[2026-05-14 10:41:24] 🧠 DECYZJA | NIEZNANY TYP ALERTU | asset=US500_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 10:47:47] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7467.34 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7467,34"}
+[2026-05-14 10:47:47] 🧠 DECYZJA | NIEZNANY TYP ALERTU | asset=US500_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 10:47:57] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7467.59 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7467,59"}
+[2026-05-14 10:47:57] 🧠 DECYZJA | NIEZNANY TYP ALERTU | asset=US500_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 10:48:47] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST | cena=79781.67 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79781,67"}
+[2026-05-14 10:48:47] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 10:48:57] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN | cena=79776.37 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79776,37"}
+[2026-05-14 10:48:57] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 10:52:48] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7468.21 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7468,21"}
+[2026-05-14 10:52:48] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 10:53:00] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7468.49 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7468,49"}
+[2026-05-14 10:53:00] ✅ ALERT HTS | US500_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=7468.49 | raw=US500_P
+[2026-05-14 10:53:41] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29498.11 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29498,11"}
+[2026-05-14 10:53:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 10:55:01] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST | cena=79785.97 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79785,97"}
+[2026-05-14 10:55:01] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 10:55:24] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29500.49 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29500,49"}
+[2026-05-14 10:55:24] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 10:55:25] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN | cena=79777.58 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79777,58"}
+[2026-05-14 10:55:25] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 10:58:41] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29501.11 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29501,11"}
+[2026-05-14 10:58:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 11:00:01] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST | cena=79781.92 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79781,92"}
+[2026-05-14 11:00:01] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 11:00:25] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29504.11 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29504,11"}
+[2026-05-14 11:00:25] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 11:00:25] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29508.36 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29508,36"}
+[2026-05-14 11:00:25] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 11:00:25] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29509.49 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29509,49"}
+[2026-05-14 11:00:25] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 11:00:27] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN | cena=79823.09 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79823,09"}
+[2026-05-14 11:00:27] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 11:03:41] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29509.18 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29509,18"}
+[2026-05-14 11:03:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 11:05:25] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29500.18 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29500,18"}
+[2026-05-14 11:05:25] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 11:06:04] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7469.49 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7469,49"}
+[2026-05-14 11:06:04] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:08:41] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29496.18 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29496,18"}
+[2026-05-14 11:08:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 11:10:07] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29506.61 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29506,61"}
+[2026-05-14 11:10:07] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 11:10:13] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7469.34 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7469,34"}
+[2026-05-14 11:10:13] ✅ ALERT HTS | US500_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=7469.34 | raw=US500_P
+[2026-05-14 11:10:16] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST | cena=79795.96 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79795,96"}
+[2026-05-14 11:10:16] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 11:10:21] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN | cena=79789.29 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79789,29"}
+[2026-05-14 11:10:21] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 11:10:25] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29474.18 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29474,18"}
+[2026-05-14 11:10:25] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 11:11:04] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7468.11 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7468,11"}
+[2026-05-14 11:11:04] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:15:14] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7468.36 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7468,36"}
+[2026-05-14 11:15:14] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=BLUE_MAIN | pozostało=599s
+[2026-05-14 11:15:22] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN | cena=79781.79 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79781,79"}
+[2026-05-14 11:15:22] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST | cena=79781.79 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79781,79"}
+[2026-05-14 11:15:22] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 11:15:22] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 11:16:05] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7468.34 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7468,34"}
+[2026-05-14 11:16:05] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:20:21] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7467.99 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7467,99"}
+[2026-05-14 11:20:21] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=BLUE_MAIN | pozostało=292s
+[2026-05-14 11:20:35] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST | cena=79800.78 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79800,78"}
+[2026-05-14 11:20:35] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 11:21:06] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7467.99 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7467,99"}
+[2026-05-14 11:21:06] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:21:28] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN | cena=79783.22 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79783,22"}
+[2026-05-14 11:21:28] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 11:26:55] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7467.84 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7467,84"}
+[2026-05-14 11:26:55] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:30:27] 📩 WEBHOOK IN | raw=US30_P | mapped=US30_P | interval=1m | type=BLUE_GHOST | cena=49939.7 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US30_P|TF:1m|Price:49939,7"}
+[2026-05-14 11:30:27] 🧠 DECYZJA | ZABLOKOWANO | asset=US30_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:31:29] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_GHOST | cena=79652.67 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79652,67"}
+[2026-05-14 11:31:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_GHOST
+[2026-05-14 11:32:29] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_MAIN | cena=79641.36 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79641,36"}
+[2026-05-14 11:32:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_MAIN
+[2026-05-14 11:34:42] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7467.46 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7467,46"}
+[2026-05-14 11:34:43] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:35:50] 📩 WEBHOOK IN | raw=US30_P | mapped=US30_P | interval=1m | type=BLUE_GHOST | cena=49940.7 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US30_P|TF:1m|Price:49940,7"}
+[2026-05-14 11:35:50] 🧠 DECYZJA | ZABLOKOWANO | asset=US30_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:35:51] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_GHOST | cena=7464.61 | payload={"text": "HTS_RED_GHOST_TOUCH|US500_P|TF:1m|Price:7464,61"}
+[2026-05-14 11:35:51] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 11:35:51] 📩 WEBHOOK IN | raw=US30_P | mapped=US30_P | interval=1m | type=BLUE_MAIN | cena=49938.7 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US30_P|TF:1m|Price:49938,7"}
+[2026-05-14 11:35:51] ✅ ALERT HTS | US30_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=49938.7 | raw=US30_P
+[2026-05-14 11:35:54] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_MAIN | cena=7464.34 | payload={"text": "HTS_RED_MAIN_TOUCH|US500_P|TF:1m|Price:7464,34"}
+[2026-05-14 11:35:54] ✅ ALERT HTS | US500_P | interval=1m | type=RED_MAIN | akcja=Dotknięcie Czerwonej | cena=7464.34 | raw=US500_P
+[2026-05-14 11:36:29] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_GHOST | cena=79611.18 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79611,18"}
+[2026-05-14 11:36:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_GHOST
+[2026-05-14 11:37:07] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24374.31 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24374,31"}
+[2026-05-14 11:37:07] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:37:09] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24371.31 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24371,31"}
+[2026-05-14 11:37:09] ✅ ALERT HTS | GER40_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=24371.31 | raw=GER40_P
+[2026-05-14 11:37:29] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_MAIN | cena=79599.83 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79599,83"}
+[2026-05-14 11:37:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_MAIN
+[2026-05-14 11:40:50] 📩 WEBHOOK IN | raw=US30_P | mapped=US30_P | interval=1m | type=BLUE_GHOST | cena=49937.2 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US30_P|TF:1m|Price:49937,2"}
+[2026-05-14 11:40:50] 🧠 DECYZJA | ZABLOKOWANO | asset=US30_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:40:51] 📩 WEBHOOK IN | raw=US30_P | mapped=US30_P | interval=1m | type=BLUE_MAIN | cena=49937.7 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US30_P|TF:1m|Price:49937,7"}
+[2026-05-14 11:40:51] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US30_P | interval=1m | type=BLUE_MAIN | pozostało=599s
+[2026-05-14 11:41:21] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_GHOST | cena=7462.99 | payload={"text": "HTS_RED_GHOST_TOUCH|US500_P|TF:1m|Price:7462,99"}
+[2026-05-14 11:41:21] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 11:41:22] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_MAIN | cena=7463.36 | payload={"text": "HTS_RED_MAIN_TOUCH|US500_P|TF:1m|Price:7463,36"}
+[2026-05-14 11:41:22] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=RED_MAIN | pozostało=572s
+[2026-05-14 11:41:30] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_GHOST | cena=79617.53 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79617,53"}
+[2026-05-14 11:41:30] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_GHOST
+[2026-05-14 11:42:36] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_MAIN | cena=79608.19 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79608,19"}
+[2026-05-14 11:42:36] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=BTCUSD_P | mapped=BTCUSD_P | interval=1m | type=RED_MAIN
+[2026-05-14 11:46:00] 📩 WEBHOOK IN | raw=UNKNOWN | mapped=UNKNOWN | interval=UNKNOWN | type=UNKNOWN | cena=Brak | payload={"text": "HTS_CROSS|US100_P|TF:1m|Price:29433,24"}
+[2026-05-14 11:46:00] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=UNKNOWN | mapped=UNKNOWN | interval=UNKNOWN | type=UNKNOWN
+[2026-05-14 11:46:22] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_MAIN | cena=7463.71 | payload={"text": "HTS_RED_MAIN_TOUCH|US500_P|TF:1m|Price:7463,71"}
+[2026-05-14 11:46:22] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=RED_GHOST | cena=7463.71 | payload={"text": "HTS_RED_GHOST_TOUCH|US500_P|TF:1m|Price:7463,71"}
+[2026-05-14 11:46:22] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=RED_MAIN | pozostało=271s
+[2026-05-14 11:46:22] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 11:48:11] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7466.24 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7466,24"}
+[2026-05-14 11:48:11] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:48:16] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7466.61 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7466,61"}
+[2026-05-14 11:48:16] ✅ ALERT HTS | US500_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=7466.61 | raw=US500_P
+[2026-05-14 11:53:22] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7468.24 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7468,24"}
+[2026-05-14 11:53:22] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:53:28] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7467.99 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7467,99"}
+[2026-05-14 11:53:28] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=BLUE_MAIN | pozostało=587s
+[2026-05-14 11:58:26] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_GHOST | cena=79597.63 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79597,63"}
+[2026-05-14 11:58:26] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 11:58:32] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_MAIN | cena=79606.18 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79606,18"}
+[2026-05-14 11:58:32] ✅ ALERT HTS | BTCUSDT_P | interval=1m | type=RED_MAIN | akcja=Dotknięcie Czerwonej | cena=79606.18 | raw=BTCUSD_P
+[2026-05-14 11:58:41] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7468.49 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7468,49"}
+[2026-05-14 11:58:41] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 11:59:31] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7467.86 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7467,86"}
+[2026-05-14 11:59:31] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=BLUE_MAIN | pozostało=224s
+[2026-05-14 12:00:35] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_GHOST | cena=79676.31 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79676,31"}
+[2026-05-14 12:00:35] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:00:57] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_MAIN | cena=79685.85 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79685,85"}
+[2026-05-14 12:00:57] ✅ ALERT HTS | BTCUSDT_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=79685.85 | raw=BTCUSD_P
+[2026-05-14 12:02:28] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29475.93 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29475,93"}
+[2026-05-14 12:02:28] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 12:02:29] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29477.74 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29477,74"}
+[2026-05-14 12:02:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:03:33] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_GHOST | cena=79650.81 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79650,81"}
+[2026-05-14 12:03:33] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 12:03:46] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_MAIN | cena=79643.55 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79643,55"}
+[2026-05-14 12:03:46] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=BTCUSDT_P | interval=1m | type=RED_MAIN | pozostało=586s
+[2026-05-14 12:05:43] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_GHOST | cena=79671.51 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79671,51"}
+[2026-05-14 12:05:43] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:07:29] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29483.36 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29483,36"}
+[2026-05-14 12:07:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 12:07:29] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29483.24 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29483,24"}
+[2026-05-14 12:07:29] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:10:59] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29491.31 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29491,31"}
+[2026-05-14 12:10:59] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29491.31 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29491,31"}
+[2026-05-14 12:10:59] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 12:10:59] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 12:10:59] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_GHOST | cena=79601.26 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79601,26"}
+[2026-05-14 12:10:59] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 12:10:59] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_MAIN | cena=79603.5 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79603,5"}
+[2026-05-14 12:10:59] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=BTCUSDT_P | interval=1m | type=RED_MAIN | pozostało=152s
+[2026-05-14 12:11:49] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_GHOST | cena=79660.75 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79660,75"}
+[2026-05-14 12:11:49] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:11:53] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_MAIN | cena=79666.3 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79666,3"}
+[2026-05-14 12:11:53] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=BTCUSDT_P | interval=1m | type=BLUE_MAIN | pozostało=244s
+[2026-05-14 12:12:41] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29488.99 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29488,99"}
+[2026-05-14 12:12:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 12:12:44] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29487.74 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29487,74"}
+[2026-05-14 12:12:44] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:15:59] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_MAIN | cena=79625.14 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79625,14"}
+[2026-05-14 12:15:59] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_GHOST | cena=79625.14 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79625,14"}
+[2026-05-14 12:15:59] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 12:15:59] ✅ ALERT HTS | BTCUSDT_P | interval=1m | type=RED_MAIN | akcja=Dotknięcie Czerwonej | cena=79625.14 | raw=BTCUSD_P
+[2026-05-14 12:17:34] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_MAIN | cena=79658.7 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79658,7"}
+[2026-05-14 12:17:34] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_GHOST | cena=79658.7 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79658,7"}
+[2026-05-14 12:17:34] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:17:34] ✅ ALERT HTS | BTCUSDT_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=79658.7 | raw=BTCUSD_P
+[2026-05-14 12:17:41] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29475.81 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29475,81"}
+[2026-05-14 12:17:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 12:17:44] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29473.18 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29473,18"}
+[2026-05-14 12:17:44] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:17:59] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29489.18 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29489,18"}
+[2026-05-14 12:17:59] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 12:18:01] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29491.18 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29491,18"}
+[2026-05-14 12:18:01] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 12:22:34] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_MAIN | cena=79683.8 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79683,8"}
+[2026-05-14 12:22:34] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_GHOST | cena=79683.8 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79683,8"}
+[2026-05-14 12:22:34] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:22:41] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29477.36 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29477,36"}
+[2026-05-14 12:22:41] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 12:22:45] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29476.99 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29476,99"}
+[2026-05-14 12:22:45] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:23:42] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_GHOST | cena=79650.85 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79650,85"}
+[2026-05-14 12:23:42] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 12:23:49] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_MAIN | cena=79643.4 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79643,4"}
+[2026-05-14 12:23:49] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=BTCUSDT_P | interval=1m | type=RED_MAIN | pozostało=430s
+[2026-05-14 12:27:36] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_MAIN | cena=79653.24 | payload={"text": "HTS_BLUE_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79653,24"}
+[2026-05-14 12:27:36] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=BLUE_GHOST | cena=79653.24 | payload={"text": "HTS_BLUE_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79653,24"}
+[2026-05-14 12:27:36] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=BTCUSDT_P | interval=1m | type=BLUE_MAIN | pozostało=297s
+[2026-05-14 12:27:36] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:27:42] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29481.11 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29481,11"}
+[2026-05-14 12:27:42] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 12:27:45] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29477.49 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29477,49"}
+[2026-05-14 12:27:45] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:28:42] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_GHOST | cena=79633.25 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79633,25"}
+[2026-05-14 12:28:42] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 12:29:12] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_MAIN | cena=79633.39 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79633,39"}
+[2026-05-14 12:29:12] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=BTCUSDT_P | interval=1m | type=RED_MAIN | pozostało=107s
+[2026-05-14 12:32:34] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7470.34 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7470,34"}
+[2026-05-14 12:32:34] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:32:34] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7470.09 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7470,09"}
+[2026-05-14 12:32:34] ✅ ALERT HTS | US500_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=7470.09 | raw=US500_P
+[2026-05-14 12:34:19] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_GHOST | cena=79596.96 | payload={"text": "HTS_RED_GHOST_TOUCH|BTCUSD_P|TF:1m|Price:79596,96"}
+[2026-05-14 12:34:19] 🧠 DECYZJA | ZABLOKOWANO | asset=BTCUSDT_P | interval=1m | type=RED_GHOST | reason=alert_disabled
+[2026-05-14 12:34:29] 📩 WEBHOOK IN | raw=BTCUSD_P | mapped=BTCUSDT_P | interval=1m | type=RED_MAIN | cena=79604.76 | payload={"text": "HTS_RED_MAIN_TOUCH|BTCUSD_P|TF:1m|Price:79604,76"}
+[2026-05-14 12:34:29] ✅ ALERT HTS | BTCUSDT_P | interval=1m | type=RED_MAIN | akcja=Dotknięcie Czerwonej | cena=79604.76 | raw=BTCUSD_P
+[2026-05-14 12:36:41] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24408.47 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24408,47"}
+[2026-05-14 12:36:41] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:36:48] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24406.81 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24406,81"}
+[2026-05-14 12:36:48] ✅ ALERT HTS | GER40_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=24406.81 | raw=GER40_P
+[2026-05-14 12:37:38] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7470.24 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7470,24"}
+[2026-05-14 12:37:38] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7470.24 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7470,24"}
+[2026-05-14 12:37:38] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=BLUE_MAIN | pozostało=596s
+[2026-05-14 12:37:38] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:42:38] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24395.97 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24395,97"}
+[2026-05-14 12:42:38] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:42:41] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24397.47 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24397,47"}
+[2026-05-14 12:42:41] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=GER40_P | interval=1m | type=BLUE_MAIN | pozostało=546s
+[2026-05-14 12:44:40] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7468.24 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7468,24"}
+[2026-05-14 12:44:40] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:44:59] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7468.59 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7468,59"}
+[2026-05-14 12:44:59] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=US500_P | interval=1m | type=BLUE_MAIN | pozostało=154s
+[2026-05-14 12:47:38] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24398.97 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24398,97"}
+[2026-05-14 12:47:38] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:47:41] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24398.47 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24398,47"}
+[2026-05-14 12:47:41] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=GER40_P | interval=1m | type=BLUE_MAIN | pozostało=246s
+[2026-05-14 12:49:41] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7468.34 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7468,34"}
+[2026-05-14 12:49:41] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:50:00] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7469.74 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7469,74"}
+[2026-05-14 12:50:00] ✅ ALERT HTS | US500_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=7469.74 | raw=US500_P
+[2026-05-14 12:52:40] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24401.81 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24401,81"}
+[2026-05-14 12:52:40] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 12:52:41] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24400.81 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24400,81"}
+[2026-05-14 12:52:41] ✅ ALERT HTS | GER40_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=24400.81 | raw=GER40_P
+[2026-05-14 12:53:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29470.24 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29470,24"}
+[2026-05-14 12:53:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29470.24 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29470,24"}
+[2026-05-14 12:53:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 12:53:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:54:17] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29486.36 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29486,36"}
+[2026-05-14 12:54:17] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 12:54:19] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29487.36 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29487,36"}
+[2026-05-14 12:54:19] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 12:58:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29468.81 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29468,81"}
+[2026-05-14 12:58:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29468.81 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29468,81"}
+[2026-05-14 12:58:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 12:58:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 13:03:33] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24412.31 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24412,31"}
+[2026-05-14 13:03:33] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 13:03:39] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24410.31 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24410,31"}
+[2026-05-14 13:03:39] 🧠 DECYZJA | COOLDOWN_ACTIVE | asset=GER40_P | interval=1m | type=BLUE_MAIN | pozostało=242s
+[2026-05-14 13:03:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29476.43 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29476,43"}
+[2026-05-14 13:03:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29476.43 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29476,43"}
+[2026-05-14 13:03:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 13:03:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 13:04:07] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29484.74 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29484,74"}
+[2026-05-14 13:04:07] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 13:04:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29486.36 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29486,36"}
+[2026-05-14 13:04:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 13:08:34] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24410.97 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24410,97"}
+[2026-05-14 13:08:34] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 13:08:39] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24409.47 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24409,47"}
+[2026-05-14 13:08:39] ✅ ALERT HTS | GER40_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=24409.47 | raw=GER40_P
+[2026-05-14 13:09:07] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29489.36 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29489,36"}
+[2026-05-14 13:09:07] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 13:09:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29494.93 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29494,93"}
+[2026-05-14 13:09:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 13:14:07] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29492.43 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29492,43"}
+[2026-05-14 13:14:07] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 13:14:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29491.49 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29491,49"}
+[2026-05-14 13:14:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 13:17:49] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29483.56 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29483,56"}
+[2026-05-14 13:17:49] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 13:19:07] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST | cena=29488.24 | payload={"text": "HTS_RED_GHOST_TOUCH|US100_P|TF:1m|Price:29488,24"}
+[2026-05-14 13:19:07] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_GHOST
+[2026-05-14 13:19:43] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN | cena=29480.56 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US100_P|TF:1m|Price:29480,56"}
+[2026-05-14 13:19:43] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_MAIN
+[2026-05-14 13:19:46] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN | cena=29481.24 | payload={"text": "HTS_RED_MAIN_TOUCH|US100_P|TF:1m|Price:29481,24"}
+[2026-05-14 13:19:46] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=RED_MAIN
+[2026-05-14 13:22:49] 📩 WEBHOOK IN | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST | cena=29465.18 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US100_P|TF:1m|Price:29465,18"}
+[2026-05-14 13:22:49] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=US100_P | mapped=US100_P | interval=1m | type=BLUE_GHOST
+[2026-05-14 13:23:00] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_GHOST | cena=7472.24 | payload={"text": "HTS_BLUE_GHOST_TOUCH|US500_P|TF:1m|Price:7472,24"}
+[2026-05-14 13:23:00] 🧠 DECYZJA | ZABLOKOWANO | asset=US500_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 13:23:43] 📩 WEBHOOK IN | raw=US500_P | mapped=US500_P | interval=1m | type=BLUE_MAIN | cena=7471.74 | payload={"text": "HTS_BLUE_MAIN_TOUCH|US500_P|TF:1m|Price:7471,74"}
+[2026-05-14 13:23:43] ✅ ALERT HTS | US500_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=7471.74 | raw=US500_P
+[2026-05-14 13:26:17] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_GHOST | cena=24419.81 | payload={"text": "HTS_BLUE_GHOST_TOUCH|GER40_P|TF:1m|Price:24419,81"}
+[2026-05-14 13:26:17] 🧠 DECYZJA | ZABLOKOWANO | asset=GER40_P | interval=1m | type=BLUE_GHOST | reason=alert_disabled
+[2026-05-14 13:26:18] 📩 WEBHOOK IN | raw=GER40_P | mapped=GER40_P | interval=1m | type=BLUE_MAIN | cena=24417.81 | payload={"text": "HTS_BLUE_MAIN_TOUCH|GER40_P|TF:1m|Price:24417,81"}
+[2026-05-14 13:26:18] ✅ ALERT HTS | GER40_P | interval=1m | type=BLUE_MAIN | akcja=Dotknięcie Niebieskiej | cena=24417.81 | raw=GER40_P
+[2026-05-14 13:27:59] 📩 WEBHOOK IN | raw=UNKNOWN | mapped=UNKNOWN | interval=UNKNOWN | type=UNKNOWN | cena=Brak | payload={"text": "HTS_CROSS|BTCUSD_P|TF:1m|Price:79325,96"}
+[2026-05-14 13:27:59] 🧠 DECYZJA | NIEZNANY SYMBOL | raw=UNKNOWN | mapped=UNKNOWN | interval=UNKNOWN | type=UNKNOWN

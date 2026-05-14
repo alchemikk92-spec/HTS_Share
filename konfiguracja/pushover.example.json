@@ -1,0 +1,5 @@
+{
+    "_komentarz": "Skopiuj ten plik jako pushover.json i wpisz wlasne klucze z https://pushover.net/. Jesli nie chcesz uzywac Pushover - zostaw puste stringi i wylacz Pushover w UI.",
+    "api_token": "",
+    "user_key": ""
+}

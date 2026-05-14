@@ -1,0 +1,36 @@
+[2026-05-14 10:53:00] ⚙️ TECH | Dźwięk lokalny OK | asset=US500_P | type=BLUE_MAIN | plik=snp_fast_1.mp3
+[2026-05-14 10:53:00] ⚙️ TECH | Pushover POMINIĘTY | asset=US500_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 11:10:13] ⚙️ TECH | Dźwięk lokalny OK | asset=US500_P | type=BLUE_MAIN | plik=snp_fast_1.mp3
+[2026-05-14 11:10:13] ⚙️ TECH | Pushover POMINIĘTY | asset=US500_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 11:35:51] ⚙️ TECH | Dźwięk lokalny OK | asset=US30_P | type=BLUE_MAIN | plik=UK100_fast_i1.mp3
+[2026-05-14 11:35:51] ⚙️ TECH | Pushover POMINIĘTY | asset=US30_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 11:35:54] ⚙️ TECH | Dźwięk lokalny OK | asset=US500_P | type=RED_MAIN | plik=snp_slow_1.mp3
+[2026-05-14 11:35:54] ⚙️ TECH | Pushover POMINIĘTY | asset=US500_P | type=RED_MAIN | reason=pushover_master_off
+[2026-05-14 11:37:09] ⚙️ TECH | Dźwięk lokalny OK | asset=GER40_P | type=BLUE_MAIN | plik=daxfast_i1.mp3
+[2026-05-14 11:37:09] ⚙️ TECH | Pushover POMINIĘTY | asset=GER40_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 11:48:16] ⚙️ TECH | Dźwięk lokalny OK | asset=US500_P | type=BLUE_MAIN | plik=snp_fast_1.mp3
+[2026-05-14 11:48:16] ⚙️ TECH | Pushover POMINIĘTY | asset=US500_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 11:58:32] ⚙️ TECH | Dźwięk lokalny OK | asset=BTCUSDT_P | type=RED_MAIN | plik=redline.mp3
+[2026-05-14 11:58:32] ⚙️ TECH | Pushover POMINIĘTY | asset=BTCUSDT_P | type=RED_MAIN | reason=pushover_master_off
+[2026-05-14 12:00:57] ⚙️ TECH | Dźwięk lokalny OK | asset=BTCUSDT_P | type=BLUE_MAIN | plik=blueline.mp3
+[2026-05-14 12:00:57] ⚙️ TECH | Pushover POMINIĘTY | asset=BTCUSDT_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 12:15:59] ⚙️ TECH | Dźwięk lokalny OK | asset=BTCUSDT_P | type=RED_MAIN | plik=redline.mp3
+[2026-05-14 12:15:59] ⚙️ TECH | Pushover POMINIĘTY | asset=BTCUSDT_P | type=RED_MAIN | reason=pushover_master_off
+[2026-05-14 12:17:34] ⚙️ TECH | Dźwięk lokalny OK | asset=BTCUSDT_P | type=BLUE_MAIN | plik=blueline.mp3
+[2026-05-14 12:17:34] ⚙️ TECH | Pushover POMINIĘTY | asset=BTCUSDT_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 12:32:34] ⚙️ TECH | Dźwięk lokalny OK | asset=US500_P | type=BLUE_MAIN | plik=snp_fast_1.mp3
+[2026-05-14 12:32:34] ⚙️ TECH | Pushover POMINIĘTY | asset=US500_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 12:34:29] ⚙️ TECH | Dźwięk lokalny OK | asset=BTCUSDT_P | type=RED_MAIN | plik=redline.mp3
+[2026-05-14 12:34:29] ⚙️ TECH | Pushover POMINIĘTY | asset=BTCUSDT_P | type=RED_MAIN | reason=pushover_master_off
+[2026-05-14 12:36:48] ⚙️ TECH | Dźwięk lokalny OK | asset=GER40_P | type=BLUE_MAIN | plik=daxfast_i1.mp3
+[2026-05-14 12:36:48] ⚙️ TECH | Pushover POMINIĘTY | asset=GER40_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 12:50:00] ⚙️ TECH | Dźwięk lokalny OK | asset=US500_P | type=BLUE_MAIN | plik=snp_fast_1.mp3
+[2026-05-14 12:50:00] ⚙️ TECH | Pushover POMINIĘTY | asset=US500_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 12:52:41] ⚙️ TECH | Dźwięk lokalny OK | asset=GER40_P | type=BLUE_MAIN | plik=daxfast_i1.mp3
+[2026-05-14 12:52:41] ⚙️ TECH | Pushover POMINIĘTY | asset=GER40_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 13:08:39] ⚙️ TECH | Dźwięk lokalny OK | asset=GER40_P | type=BLUE_MAIN | plik=daxfast_i1.mp3
+[2026-05-14 13:08:39] ⚙️ TECH | Pushover POMINIĘTY | asset=GER40_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 13:23:43] ⚙️ TECH | Dźwięk lokalny OK | asset=US500_P | type=BLUE_MAIN | plik=snp_fast_1.mp3
+[2026-05-14 13:23:43] ⚙️ TECH | Pushover POMINIĘTY | asset=US500_P | type=BLUE_MAIN | reason=pushover_master_off
+[2026-05-14 13:26:18] ⚙️ TECH | Dźwięk lokalny OK | asset=GER40_P | type=BLUE_MAIN | plik=daxfast_i1.mp3
+[2026-05-14 13:26:18] ⚙️ TECH | Pushover POMINIĘTY | asset=GER40_P | type=BLUE_MAIN | reason=pushover_master_off

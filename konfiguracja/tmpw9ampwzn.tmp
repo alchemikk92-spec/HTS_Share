@@ -1,0 +1,1932 @@
+{
+    "global_master_switch": true,
+    "global_timer_until": null,
+    "global_timer_duration_minutes": 240,
+    "sound_master_active": true,
+    "sound_master_expires_at": null,
+    "pushover_master_active": false,
+    "pushover_master_expires_at": null,
+    "ui_theme": "neon",
+    "assets": {
+        "GER40_P": {
+            "enabled": true,
+            "intervals": {
+                "1m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxfast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 1778751429.1620157,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxslow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "5m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxfast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxslow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "15m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxfast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxslow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "30m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxfast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxslow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxfast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxslow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "4h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxfast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxslow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1d": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxfast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "daxslow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                }
+            }
+        },
+        "BTCUSDT_P": {
+            "enabled": true,
+            "intervals": {
+                "1m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "blueline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 1778753854.1471515,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "redline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 1778753759.9395654,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "5m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "blueline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "redline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "15m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "blueline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "redline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "30m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "blueline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "redline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "blueline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "redline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "4h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "blueline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "redline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1d": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "blueline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "redline.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                }
+            }
+        },
+        "UK100_P": {
+            "enabled": true,
+            "intervals": {
+                "1m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_slow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "5m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_slow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "15m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_slow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "30m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_slow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_slow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "4h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_slow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1d": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_slow_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                }
+            }
+        },
+        "US30_P": {
+            "enabled": true,
+            "intervals": {
+                "1m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 1778751351.2876344,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "5m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "15m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "30m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "4h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1d": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "UK100_fast_i1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                }
+            }
+        },
+        "US500_P": {
+            "enabled": true,
+            "intervals": {
+                "1m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_fast_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 1778752096.1077468,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_slow_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 1778751354.7930384,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "5m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_fast_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_slow_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "15m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_fast_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_slow_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "30m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_fast_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_slow_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_fast_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_slow_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "4h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_fast_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_slow_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1d": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_fast_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": true,
+                            "cooldown_minutes": 15,
+                            "local_sound": "snp_slow_1.mp3",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                }
+            }
+        },
+        "TEST": {
+            "enabled": true,
+            "intervals": {
+                "1m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "5m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "15m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "30m": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "4h": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                },
+                "1d": {
+                    "enabled": true,
+                    "alerts": {
+                        "BLUE_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_MAIN": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "BLUE_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        },
+                        "RED_GHOST": {
+                            "enabled": false,
+                            "cooldown_minutes": 15,
+                            "local_sound": "Brak",
+                            "pushover_enabled": false,
+                            "pushover_sound": "pushover",
+                            "pushover_cooldown_minutes": 60,
+                            "last_alert_time": 0,
+                            "last_pushover_time": 0
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
