@@ -21,5 +21,7 @@
     "SPX500": "US500_P",
     "US500": "US500_P",
     "US500_P": "US500_P",
-    "TEST": "TEST"
+    "TEST": "NASDAQ",
+    "US100_P": "NASDAQ",
+    "NASDAQ": "NASDAQ"
 }

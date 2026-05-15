@@ -1,6 +1,7 @@
 using System;
 using System.Net.Http;
 using System.Text;
+using System.Threading.Tasks;
 using cAlgo.API;
 using cAlgo.API.Indicators;
 using cAlgo.API.Internals;
@@ -46,6 +47,12 @@ namespace cAlgo.Robots
         [Parameter("Ręczna cena testowa", Group = "Webhook", DefaultValue = 105000.12)]
         public double ManualTestPrice { get; set; }
 
+        [Parameter("Heartbeat aktywny", Group = "Heartbeat", DefaultValue = true)]
+        public bool EnableHeartbeat { get; set; }
+
+        [Parameter("Heartbeat co (min)", Group = "Heartbeat", DefaultValue = 10)]
+        public int HeartbeatMinutes { get; set; }
+
         // --- COOLDOWNS (MINUTY) ---
         [Parameter("CD BLUE (min)", Group = "Cooldowns", DefaultValue = 5)]
         public int CdBlue { get; set; }
@@ -78,11 +85,12 @@ namespace cAlgo.Robots
         private DateTime lastGBlue = DateTime.MinValue;
         private DateTime lastGRed = DateTime.MinValue;
         private DateTime lastCross = DateTime.MinValue;
+        private DateTime lastHeartbeat = DateTime.MinValue;
 
         // Stan z poprzedniego ticka: czy niebieska i czerwona wstęga się nakładały
         private bool _prevBandsOverlapping = false;
 
-        private static readonly HttpClient client = new HttpClient();
+        private static readonly HttpClient client = CreateHttpClient();
 
         private Button _testButton;
 
@@ -100,6 +108,7 @@ namespace cAlgo.Robots
             Print("Webhook URL: {0}", WebhookUrl);
             Print("ShowTestButton: {0}", ShowTestButton);
             Print("Interwał webhooka: {0}", GetWebhookInterval());
+            Print("Heartbeat: {0} co {1} min", EnableHeartbeat ? "ON" : "OFF", HeartbeatMinutes);
 
             // Inicjalizacja stanu cross na starcie
             if (Bars.Count > 1)
@@ -151,6 +160,8 @@ namespace cAlgo.Robots
 
             _prevBandsOverlapping = bandsOverlapping;
 
+            TrySendHeartbeat();
+
             if (DebugValues)
             {
                 Print("bL={0:F5} bH={1:F5} rL={2:F5} rH={3:F5} gbL={4:F5} gbH={5:F5} grL={6:F5} grH={7:F5}",
@@ -198,6 +209,13 @@ namespace cAlgo.Robots
         private async void TestButton_Click(ButtonClickEventArgs args)
         {
             await SendTestWebhook();
+        }
+
+        private static HttpClient CreateHttpClient()
+        {
+            var httpClient = new HttpClient();
+            httpClient.Timeout = TimeSpan.FromSeconds(5);
+            return httpClient;
         }
 
         private void CheckAndSend(bool isTouched, ref DateTime lastTime, int cdMinutes, string label)
@@ -285,6 +303,30 @@ namespace cAlgo.Robots
             }
         }
 
+        private void TrySendHeartbeat()
+        {
+            int heartbeatMinutes = Math.Max(1, HeartbeatMinutes);
+            if (!EnableHeartbeat)
+                return;
+
+            if ((Server.TimeInUtc - lastHeartbeat).TotalMinutes < heartbeatMinutes)
+                return;
+
+            lastHeartbeat = Server.TimeInUtc;
+
+            string msg = string.Format(
+                "HTS_HEARTBEAT|{0}|TF:{1}|Price:{2:0.#####}",
+                SymbolName,
+                GetWebhookInterval(),
+                Symbol.Bid
+            );
+
+            SendWebhook(msg);
+
+            if (DebugValues)
+                Print("Heartbeat: {0}", msg);
+        }
+
         private string NormalizeTestLabel(string label)
         {
             if (string.IsNullOrWhiteSpace(label))
@@ -331,34 +373,48 @@ namespace cAlgo.Robots
             return TimeFrame.ToString();
         }
 
-        private async void SendWebhook(string message)
+        private void SendWebhook(string message)
         {
-            await SendWebhookInternal(message, false);
+            _ = SendWebhookInternal(message, false);
         }
 
-        private async System.Threading.Tasks.Task<bool> SendWebhookInternal(string message, bool printResponse)
+        private async Task<bool> SendWebhookInternal(string message, bool printResponse)
         {
-            try
+            string json = "{\"text\":\"" + EscapeJson(message) + "\"}";
+
+            for (int attempt = 1; attempt <= 2; attempt++)
             {
-                string json = "{\"text\":\"" + EscapeJson(message) + "\"}";
-                var content = new StringContent(json, Encoding.UTF8, "application/json");
-
-                HttpResponseMessage response = await client.PostAsync(WebhookUrl, content);
-                string responseText = await response.Content.ReadAsStringAsync();
-
-                if (printResponse)
+                try
                 {
-                    Print("Webhook status: {0}", (int)response.StatusCode);
-                    Print("Webhook body: {0}", responseText);
-                }
+                    using (var content = new StringContent(json, Encoding.UTF8, "application/json"))
+                    {
+                        HttpResponseMessage response = await client.PostAsync(WebhookUrl, content);
+                        string responseText = await response.Content.ReadAsStringAsync();
 
-                return response.IsSuccessStatusCode;
+                        if (printResponse)
+                        {
+                            Print("Webhook status: {0}", (int)response.StatusCode);
+                            Print("Webhook body: {0}", responseText);
+                        }
+
+                        if (response.IsSuccessStatusCode)
+                            return true;
+
+                        Print("Webhook HTTP {0} (proba {1}/2) | body={2}", (int)response.StatusCode, attempt, responseText);
+                    }
+
+                    if (attempt < 2)
+                        await Task.Delay(400);
+                }
+                catch (Exception ex)
+                {
+                    Print("Błąd Webhook (proba {0}/2): {1}", attempt, ex.Message);
+                    if (attempt < 2)
+                        await Task.Delay(400);
+                }
             }
-            catch (Exception ex)
-            {
-                Print("Błąd Webhook: {0}", ex.Message);
-                return false;
-            }
+
+            return false;
         }
 
         private string EscapeJson(string value)

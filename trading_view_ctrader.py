@@ -1,3 +1,4 @@
+import builtins
 import copy
 import html
 import json
@@ -51,11 +52,13 @@ def get_local_ip():
         return "127.0.0.1"
 
 LOCAL_IP = get_local_ip()
-ALERT_ORDER = ["BLUE_MAIN", "RED_MAIN", "BLUE_GHOST", "RED_GHOST"]
+ALERT_ORDER = ["BLUE_MAIN", "RED_MAIN", "BLUE_GHOST", "RED_GHOST", "CROSS"]
+SUPPORTED_INTERVALS = ["1m", "2m", "3m", "4m", "5m", "10m", "15m", "20m", "30m", "45m", "1h", "2h", "3h", "4h", "6h", "8h", "12h", "1d", "1w", "1mo"]
+DEFAULT_UI_INTERVALS = ["1m", "5m", "15m", "30m", "1h", "4h", "1d"]
 
 def get_default_assets():
     """Zwraca domyślne aktywa — mogą być nadpisane z configu."""
-    return ["GER40_P", "BTCUSDT_P", "UK100_P", "US30_P"]
+    return ["GER40_P", "BTCUSDT_P", "UK100_P", "US30_P", "US500_P", "US100_P"]
 
 ALERT_META = {
     "BLUE_MAIN": {
@@ -89,6 +92,14 @@ ALERT_META = {
         "accent": "#FF7043",
         "soft": "rgba(255, 112, 67, 0.12)",
         "border": "rgba(255, 112, 67, 0.36)",
+    },
+    "CROSS": {
+        "title": "Cross",
+        "label": "Cross wsteg",
+        "short": "CROSS",
+        "accent": "#F7D154",
+        "soft": "rgba(247, 209, 84, 0.12)",
+        "border": "rgba(247, 209, 84, 0.34)",
     },
 }
 
@@ -130,13 +141,31 @@ DEFAULT_SYMBOL_ALIASES = {
 }
 
 TEXT_ALERT_REGEX = re.compile(
-    r"^HTS_(BLUE_MAIN|RED_MAIN|BLUE_GHOST|RED_GHOST)_TOUCH\|([^|]+)(?:\|TF:([^|]+))?\|Price:([-+]?\d+(?:[\.,]\d+)?)$",
+    r"^HTS_(BLUE_MAIN|RED_MAIN|BLUE_GHOST|RED_GHOST|CROSS|HEARTBEAT)(?:_TOUCH)?\|([^|]+)(?:\|TF:([^|]+))?\|Price:([-+]?\d+(?:[\.,]\d+)?)$",
     re.IGNORECASE,
 )
 
 log_lock = threading.Lock()
 audio_lock = threading.Lock()
 AUDIO_READY = False
+
+
+def get_runtime_store():
+    if not hasattr(builtins, "_ctrader_runtime_store"):
+        builtins._ctrader_runtime_store = {
+            "lock": threading.Lock(),
+            "state": {
+                "last_alert_time": {},
+                "last_pushover_time": {},
+                "last_heartbeat_time": {},
+            },
+        }
+    return builtins._ctrader_runtime_store
+
+
+_runtime_store = get_runtime_store()
+runtime_lock = _runtime_store["lock"]
+RUNTIME_STATE = _runtime_store["state"]
 
 
 # ==========================================
@@ -174,11 +203,12 @@ def default_alert_config():
     }
 
 
-INTERVALS = ["1m", "5m", "15m", "30m", "1h", "4h", "1d"]
+INTERVALS = SUPPORTED_INTERVALS
 
 def default_asset_config():
     return {
         "enabled": True,
+        "ctrader_symbol": "",
         "intervals": {
             interval: {
                 "enabled": True,
@@ -202,6 +232,8 @@ def default_config():
         "pushover_master_active": False,
         "pushover_master_expires_at": None,
         "ui_theme": "dark",
+        "selected_intervals": DEFAULT_UI_INTERVALS.copy(),
+        "heartbeat_expected_minutes": 15,
         "assets": {
             asset: default_asset_config()
             for asset in get_default_assets()
@@ -319,6 +351,13 @@ def migrate_from_legacy_if_needed():
 
 
 def normalize_config(config):
+    selected_intervals_raw = config.get("selected_intervals", DEFAULT_UI_INTERVALS)
+    if not isinstance(selected_intervals_raw, list):
+        selected_intervals_raw = DEFAULT_UI_INTERVALS
+    selected_intervals = [iv for iv in selected_intervals_raw if iv in SUPPORTED_INTERVALS]
+    if not selected_intervals:
+        selected_intervals = DEFAULT_UI_INTERVALS.copy()
+
     normalized = {
         "global_master_switch": config.get("global_master_switch", True),
         "global_timer_until": config.get("global_timer_until"),
@@ -328,6 +367,8 @@ def normalize_config(config):
         "pushover_master_active": config.get("pushover_master_active", False),
         "pushover_master_expires_at": config.get("pushover_master_expires_at"),
         "ui_theme": config.get("ui_theme", "dark"),
+        "selected_intervals": selected_intervals,
+        "heartbeat_expected_minutes": int(config.get("heartbeat_expected_minutes", 15)),
         "assets": {},
     }
 
@@ -345,6 +386,7 @@ def normalize_config(config):
 
         normalized["assets"][asset_name] = {
             "enabled": raw_asset.get("enabled", True),
+            "ctrader_symbol": str(raw_asset.get("ctrader_symbol", asset_name)).strip().upper(),
             "intervals": {},
         }
 
@@ -403,11 +445,12 @@ def load_config():
         return cfg
 
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
-        config = json.load(f)
+        raw_config = json.load(f)
 
-    config = normalize_config(config)
-    save_config(config)
-    return config
+    normalized = normalize_config(raw_config)
+    if normalized != raw_config:
+        save_config(normalized)
+    return normalized
 
 
 
@@ -486,14 +529,62 @@ def guess_primary_ctrader_symbol(asset_name: str, symbol_map: dict) -> str:
 def build_asset_registry_rows(config: dict, symbol_map: dict) -> list[dict]:
     rows = []
     for asset_name in get_visible_assets(config):
+        asset_cfg = config.get("assets", {}).get(asset_name, {})
+        saved_ctrader_symbol = str(asset_cfg.get("ctrader_symbol", "") or "").strip().upper()
         rows.append(
             {
                 "_source_asset": asset_name,
-                "cTrader symbol": guess_primary_ctrader_symbol(asset_name, symbol_map),
+                "cTrader symbol": saved_ctrader_symbol or guess_primary_ctrader_symbol(asset_name, symbol_map),
                 "Nazwa w programie": asset_name,
             }
         )
     return rows
+
+
+def get_selected_intervals(config: dict) -> list[str]:
+    raw = config.get("selected_intervals", DEFAULT_UI_INTERVALS)
+    if not isinstance(raw, list):
+        raw = DEFAULT_UI_INTERVALS
+    selected = [iv for iv in raw if iv in SUPPORTED_INTERVALS]
+    return selected or DEFAULT_UI_INTERVALS.copy()
+
+
+def make_runtime_alert_key(asset: str, interval: str, alert_type: str) -> str:
+    return f"{str(asset).upper()}|{str(interval).lower()}|{str(alert_type).upper()}"
+
+
+def make_runtime_interval_key(asset: str, interval: str) -> str:
+    return f"{str(asset).upper()}|{str(interval).lower()}"
+
+
+def get_runtime_last_alert_time(asset: str, interval: str, alert_type: str, fallback: float = 0.0) -> float:
+    with runtime_lock:
+        return float(RUNTIME_STATE["last_alert_time"].get(make_runtime_alert_key(asset, interval, alert_type), fallback))
+
+
+def set_runtime_last_alert_time(asset: str, interval: str, alert_type: str, value: float) -> None:
+    with runtime_lock:
+        RUNTIME_STATE["last_alert_time"][make_runtime_alert_key(asset, interval, alert_type)] = float(value)
+
+
+def get_runtime_last_pushover_time(asset: str, interval: str, alert_type: str, fallback: float = 0.0) -> float:
+    with runtime_lock:
+        return float(RUNTIME_STATE["last_pushover_time"].get(make_runtime_alert_key(asset, interval, alert_type), fallback))
+
+
+def set_runtime_last_pushover_time(asset: str, interval: str, alert_type: str, value: float) -> None:
+    with runtime_lock:
+        RUNTIME_STATE["last_pushover_time"][make_runtime_alert_key(asset, interval, alert_type)] = float(value)
+
+
+def get_runtime_last_heartbeat(asset: str, interval: str) -> float:
+    with runtime_lock:
+        return float(RUNTIME_STATE["last_heartbeat_time"].get(make_runtime_interval_key(asset, interval), 0.0))
+
+
+def set_runtime_last_heartbeat(asset: str, interval: str, value: float) -> None:
+    with runtime_lock:
+        RUNTIME_STATE["last_heartbeat_time"][make_runtime_interval_key(asset, interval)] = float(value)
 
 
 
@@ -644,6 +735,41 @@ def format_seconds_to_mmss(seconds):
     return f"{minutes:02d}:{secs:02d}"
 
 
+def format_minutes_age(seconds):
+    seconds = max(0, int(seconds))
+    if seconds < 60:
+        return "<1m"
+    minutes = seconds // 60
+    if minutes < 60:
+        return f"{minutes}m"
+    hours = minutes // 60
+    rem_minutes = minutes % 60
+    if rem_minutes:
+        return f"{hours}h {rem_minutes}m"
+    return f"{hours}h"
+
+
+def get_heartbeat_status(config, asset, interval):
+    last_seen = get_runtime_last_heartbeat(asset, interval)
+    expected_minutes = max(1, int(config.get("heartbeat_expected_minutes", 15)))
+    if last_seen <= 0:
+        return {
+            "state": "missing",
+            "label": "!! brak",
+            "age": None,
+            "stale": True,
+        }
+
+    age_seconds = max(0, int(time.time() - last_seen))
+    stale = age_seconds > expected_minutes * 60
+    return {
+        "state": "stale" if stale else "ok",
+        "label": f'{"!! opozniony" if stale else "OK"} {format_minutes_age(age_seconds)}',
+        "age": age_seconds,
+        "stale": stale,
+    }
+
+
 
 def get_alert_cfg(config, asset, alert_type, interval=None):
     """Zwraca config alertu dla danego aktywa, alert_type, i opcjonalnie interwału."""
@@ -697,9 +823,11 @@ def set_interval_enabled(config, asset, interval, enabled):
     config["assets"][asset]["intervals"][interval]["enabled"] = bool(enabled)
 
 
-def get_alert_freeze_remaining_seconds(alert_cfg):
+def get_alert_freeze_remaining_seconds(alert_cfg, asset=None, interval=None, alert_type=None):
     current_time = time.time()
     last_time = alert_cfg.get("last_alert_time", 0)
+    if asset is not None and interval is not None and alert_type is not None:
+        last_time = get_runtime_last_alert_time(asset, interval, alert_type, last_time)
     cooldown_seconds = int(alert_cfg.get("cooldown_minutes", 15) * 60)
     remaining = int((last_time + cooldown_seconds) - current_time)
     return max(0, remaining)
@@ -768,9 +896,53 @@ def normalize_interval(raw_interval):
         "4h": "4h",
         "h4": "4h",
         "hour4": "4h",
+        "120": "2h",
+        "120m": "2h",
+        "2h": "2h",
+        "h2": "2h",
+        "180": "3h",
+        "180m": "3h",
+        "3h": "3h",
+        "h3": "3h",
+        "360": "6h",
+        "360m": "6h",
+        "6h": "6h",
+        "h6": "6h",
+        "480": "8h",
+        "480m": "8h",
+        "8h": "8h",
+        "h8": "8h",
+        "720": "12h",
+        "720m": "12h",
+        "12h": "12h",
+        "h12": "12h",
+        "2": "2m",
+        "2m": "2m",
+        "m2": "2m",
+        "3": "3m",
+        "3m": "3m",
+        "m3": "3m",
+        "4": "4m",
+        "4m": "4m",
+        "m4": "4m",
+        "10": "10m",
+        "10m": "10m",
+        "m10": "10m",
+        "20": "20m",
+        "20m": "20m",
+        "m20": "20m",
+        "45": "45m",
+        "45m": "45m",
+        "m45": "45m",
         "1d": "1d",
         "daily": "1d",
         "d1": "1d",
+        "1w": "1w",
+        "weekly": "1w",
+        "w1": "1w",
+        "1mo": "1mo",
+        "monthly": "1mo",
+        "mo1": "1mo",
     }
 
     return mapping.get(interval, str(raw_interval).strip())
@@ -798,6 +970,8 @@ def normalize_alert_type(raw_alert_type):
         "RED_MAIN": "RED_MAIN",
         "BLUE_GHOST": "BLUE_GHOST",
         "RED_GHOST": "RED_GHOST",
+        "CROSS": "CROSS",
+        "HEARTBEAT": "HEARTBEAT",
         "DOTKNIECIE_NIEBIESKIEJ": "BLUE_MAIN",
         "DOTKNIĘCIE_NIEBIESKIEJ": "BLUE_MAIN",
         "DOTKNIECIE_CZERWONEJ": "RED_MAIN",
@@ -901,6 +1075,11 @@ def webhook_receiver():
         log_decision(f"ZABLOKOWANO | asset={mapped_symbol} | interval={interval} | reason=interval_disabled | type={alert_type}")
         return jsonify({"status": "interval_disabled"}), 200
 
+    if alert_type == "HEARTBEAT":
+        set_runtime_last_heartbeat(mapped_symbol, interval, time.time())
+        log_tech(f"HEARTBEAT OK | asset={mapped_symbol} | interval={interval} | cena={cena}")
+        return jsonify({"status": "heartbeat_ok"}), 200
+
     if alert_type not in ALERT_ORDER:
         log_decision(f"NIEZNANY TYP ALERTU | asset={mapped_symbol} | interval={interval} | type={alert_type}")
         return jsonify({"status": "unknown_alert_type"}), 200
@@ -912,7 +1091,7 @@ def webhook_receiver():
         return jsonify({"status": "alert_disabled"}), 200
 
     current_time = time.time()
-    last_time = alert_cfg.get("last_alert_time", 0)
+    last_time = get_runtime_last_alert_time(mapped_symbol, interval, alert_type, alert_cfg.get("last_alert_time", 0))
     cooldown_seconds = int(alert_cfg["cooldown_minutes"] * 60)
 
     if current_time - last_time < cooldown_seconds:
@@ -920,8 +1099,8 @@ def webhook_receiver():
         log_decision(f"COOLDOWN_ACTIVE | asset={mapped_symbol} | interval={interval} | type={alert_type} | pozostało={remain}s")
         return jsonify({"status": "cooldown_active"}), 200
 
-    config["assets"][mapped_symbol]["intervals"][interval]["alerts"][alert_type]["last_alert_time"] = current_time
-    save_config(config)
+    set_runtime_last_alert_time(mapped_symbol, interval, alert_type, current_time)
+    set_runtime_last_heartbeat(mapped_symbol, interval, current_time)
 
     sound_master_on = config.get("sound_master_active", True)
     if alert_cfg["local_sound"] != "Brak" and sound_master_on:
@@ -942,7 +1121,7 @@ def webhook_receiver():
     pushover_master_on = config.get("pushover_master_active", False)
     if alert_cfg["pushover_enabled"] and pushover_master_on:
         po_cd_secs = int(alert_cfg.get("pushover_cooldown_minutes", 0)) * 60
-        last_po_time = float(alert_cfg.get("last_pushover_time", 0))
+        last_po_time = get_runtime_last_pushover_time(mapped_symbol, interval, alert_type, float(alert_cfg.get("last_pushover_time", 0)))
         if po_cd_secs > 0 and current_time - last_po_time < po_cd_secs:
             po_remain = int(po_cd_secs - (current_time - last_po_time))
             log_tech(f"Pushover COOLDOWN | asset={mapped_symbol} | type={alert_type} | pozostało={po_remain}s")
@@ -950,8 +1129,7 @@ def webhook_receiver():
             try:
                 msg = f"🔥 {mapped_symbol} [{interval}] - {akcja} | Cena: {cena}"
                 po.send_alert_to_tomek(text=msg, sound=alert_cfg["pushover_sound"], priority=0)
-                config["assets"][mapped_symbol]["intervals"][interval]["alerts"][alert_type]["last_pushover_time"] = current_time
-                save_config(config)
+                set_runtime_last_pushover_time(mapped_symbol, interval, alert_type, current_time)
                 log_tech(
                     f"Pushover OK | asset={mapped_symbol} | type={alert_type} | sound={alert_cfg['pushover_sound']} | text={msg}"
                 )
@@ -1401,6 +1579,7 @@ st.session_state.setup_wizard_done = True
 
 def render_public_trader_workspace():
     visible_assets = get_visible_assets(config)
+    selected_intervals = get_selected_intervals(config)
     theme_keys = list(THEMES.keys())
     theme_labels = {key: THEMES[key]["name"] for key in theme_keys}
     saved_theme = config.get("ui_theme", st.session_state.get("selected_theme", "dark"))
@@ -1568,6 +1747,7 @@ def render_public_trader_workspace():
                 </div>
                 <div class="trade-chip-row">
                     <div class="trade-chip">Aktywa: {len(visible_assets)}</div>
+                    <div class="trade-chip">TF: {", ".join(selected_intervals)}</div>
                     <div class="trade-chip">Pushover: {"READY" if pushover_cfg["api_token"] and pushover_cfg["user_key"] else "SETUP"}</div>
                     <div class="trade-chip">Engine: {"LIVE" if config.get("global_master_switch", True) else "PAUSED"}</div>
                 </div>
@@ -1589,6 +1769,7 @@ def render_public_trader_workspace():
                 <div class="trade-mini-title">Desk Snapshot</div>
                 <div class="trade-ladder">
                     <div class="trade-ladder-row"><span>System</span><b>{"ONLINE" if config.get("global_master_switch", True) else "PAUSED"}</b></div>
+                    <div class="trade-ladder-row"><span>Heartbeat</span><b>{int(config.get("heartbeat_expected_minutes", 15))}m SLA</b></div>
                     <div class="trade-ladder-row"><span>Sound</span><b>{"ON" if config.get("sound_master_active", True) else "OFF"}</b></div>
                     <div class="trade-ladder-row"><span>Pushover</span><b>{"ON" if config.get("pushover_master_active", False) else "OFF"}</b></div>
                     <div class="trade-ladder-row"><span>Theme</span><b>{theme_labels.get(st.session_state["ct_theme_selector"], "Dark")}</b></div>
@@ -1611,7 +1792,7 @@ def render_public_trader_workspace():
             save_col, info_col = st.columns([1.2, 2.8])
             if save_col.button("💾 Zapisz alerty", key="public_save_all_top", type="primary", use_container_width=True):
                 for asset in visible_assets:
-                    for interval in INTERVALS:
+                    for interval in selected_intervals:
                         for alert_type in ALERT_ORDER:
                             current_alert_cfg = get_alert_cfg(config, asset, alert_type, interval=interval)
                             new_alert_cfg = {
@@ -1630,17 +1811,17 @@ def render_public_trader_workspace():
                 st.rerun()
             info_col.caption("Alerty sa edytowane per interwal wewnatrz kart ponizej, ale bez starego globalnego paska u gory.")
 
-            interval_tabs = st.tabs([f"⏱ {interval}" for interval in INTERVALS])
-            for tab_idx, interval in enumerate(INTERVALS):
+            interval_tabs = st.tabs([f"⏱ {interval}" for interval in selected_intervals])
+            for tab_idx, interval in enumerate(selected_intervals):
                 with interval_tabs[tab_idx]:
                     for asset in visible_assets:
                         asset_cfg = config["assets"][asset]
                         badge_color = ASSET_COLORS.get(asset, "#26A69A")
-                        row_cols = st.columns(4)
+                        row_cols = st.columns(len(ALERT_ORDER))
                         for idx, alert_type in enumerate(ALERT_ORDER):
                             alert_cfg = get_alert_cfg(config, asset, alert_type, interval=interval)
                             meta = ALERT_META[alert_type]
-                            remaining = get_alert_freeze_remaining_seconds(alert_cfg)
+                            remaining = get_alert_freeze_remaining_seconds(alert_cfg, asset, interval, alert_type)
                             enabled_key = f"public_enabled_{interval}_{asset}_{alert_type}"
                             cooldown_key = f"public_cooldown_{interval}_{asset}_{alert_type}"
                             loc_key = f"public_loc_{interval}_{asset}_{alert_type}"
@@ -1713,19 +1894,21 @@ def render_public_trader_workspace():
             st.number_input("Auto OFF za (min)", min_value=1, max_value=10080, value=int(config.get("global_timer_duration_minutes", 240)), step=1, key="cfg_global_timer_minutes")
             st.toggle("Dzwiek MP3 aktywny", value=bool(config.get("sound_master_active", True)), key="cfg_sound_master_active")
             st.toggle("Pushover aktywny", value=bool(config.get("pushover_master_active", False)), key="cfg_pushover_master_active")
+            st.multiselect("Timeframey w aplikacji", SUPPORTED_INTERVALS, default=selected_intervals, key="cfg_selected_intervals")
         with cfg_col2:
+            st.number_input("Heartbeat alarm po (min)", min_value=1, max_value=240, value=int(config.get("heartbeat_expected_minutes", 15)), step=1, key="cfg_heartbeat_expected_minutes")
             st.text_input("Pushover API Token", key="cfg_po_api_token", type="password")
             st.text_input("Pushover User Key", key="cfg_po_user_key", type="password")
             st.caption("Po zapisie program pamieta dane Pushover w `konfiguracja/pushover.json`.")
 
         st.markdown("---")
         st.markdown("**Matryca aktywacji aktywow i interwalow**")
-        st.caption("W jednym miejscu mozesz wylaczyc cale aktywo albo konkretny interwal dla danego aktywa. Wylaczony interwal blokuje wszystkie alerty dla tego symbolu i TF.")
+        st.caption("W jednym miejscu mozesz wylaczyc cale aktywo albo konkretny interwal dla danego aktywa. Wylaczony interwal blokuje wszystkie alerty dla tego symbolu i TF. Brak heartbeat od razu pokazuje, ze wykres nie wysyla danych.")
         if visible_assets:
-            header_cols = st.columns([1.6, 0.6] + [0.55] * len(INTERVALS))
+            header_cols = st.columns([1.8, 0.6] + [0.75] * len(selected_intervals))
             header_cols[0].markdown("**Aktywo**")
             header_cols[1].markdown("**ALL**")
-            for idx, interval in enumerate(INTERVALS):
+            for idx, interval in enumerate(selected_intervals):
                 header_cols[idx + 2].markdown(f"**{interval}**")
 
             for asset in visible_assets:
@@ -1735,21 +1918,38 @@ def render_public_trader_workspace():
                 if asset_enabled_key not in st.session_state:
                     st.session_state[asset_enabled_key] = asset_cfg.get("enabled", True)
 
-                row_cols = st.columns([1.6, 0.6] + [0.55] * len(INTERVALS))
+                asset_has_issue = False
+                for interval in selected_intervals:
+                    interval_cfg = get_interval_cfg(config, asset, interval)
+                    if interval_cfg.get("enabled", True) and get_heartbeat_status(config, asset, interval)["stale"]:
+                        asset_has_issue = True
+                        break
+
+                row_cols = st.columns([1.8, 0.6] + [0.75] * len(selected_intervals))
+                asset_prefix = "!! " if asset_has_issue else ""
+                asset_suffix = "  HB?" if asset_has_issue else ""
                 row_cols[0].markdown(
-                    f'<div style="color:{badge_color};font-weight:800;font-size:13px;padding-top:8px;">{asset}</div>',
+                    f'<div style="color:{badge_color};font-weight:800;font-size:13px;padding-top:8px;">{asset_prefix}{asset}{asset_suffix}</div>',
                     unsafe_allow_html=True,
                 )
                 with row_cols[1]:
                     st.toggle("ALL", key=asset_enabled_key, label_visibility="collapsed")
 
-                for idx, interval in enumerate(INTERVALS):
+                for idx, interval in enumerate(selected_intervals):
                     interval_key = f"public_interval_enabled_{asset}_{interval}"
                     interval_cfg = get_interval_cfg(config, asset, interval)
                     if interval_key not in st.session_state:
                         st.session_state[interval_key] = interval_cfg.get("enabled", True)
+                    heartbeat_status = get_heartbeat_status(config, asset, interval)
                     with row_cols[idx + 2]:
                         st.toggle(interval, key=interval_key, label_visibility="collapsed")
+                        if st.session_state.get(interval_key, interval_cfg.get("enabled", True)):
+                            if heartbeat_status["state"] == "ok":
+                                st.caption(f"OK {heartbeat_status['label'].split(' ', 1)[-1]}")
+                            else:
+                                st.caption(f":red[{heartbeat_status['label']}]")
+                        else:
+                            st.caption("OFF")
         else:
             st.info("Brak aktywow.")
 
@@ -1775,12 +1975,15 @@ def render_public_trader_workspace():
             config["global_timer_duration_minutes"] = int(st.session_state.get("cfg_global_timer_minutes", config.get("global_timer_duration_minutes", 240)))
             config["sound_master_active"] = bool(st.session_state.get("cfg_sound_master_active", config.get("sound_master_active", True)))
             config["pushover_master_active"] = bool(st.session_state.get("cfg_pushover_master_active", config.get("pushover_master_active", False)))
+            selected_intervals_value = st.session_state.get("cfg_selected_intervals", selected_intervals)
+            config["selected_intervals"] = [iv for iv in selected_intervals_value if iv in SUPPORTED_INTERVALS] or DEFAULT_UI_INTERVALS.copy()
+            config["heartbeat_expected_minutes"] = int(st.session_state.get("cfg_heartbeat_expected_minutes", config.get("heartbeat_expected_minutes", 15)))
             st.session_state.selected_theme = config["ui_theme"]
 
             for asset in get_visible_assets(config):
                 asset_enabled_key = f"public_asset_enabled_{asset}"
                 config["assets"][asset]["enabled"] = bool(st.session_state.get(asset_enabled_key, config["assets"][asset].get("enabled", True)))
-                for interval in INTERVALS:
+                for interval in SUPPORTED_INTERVALS:
                     interval_key = f"public_interval_enabled_{asset}_{interval}"
                     set_interval_enabled(
                         config,
@@ -1808,6 +2011,7 @@ def render_public_trader_workspace():
                     continue
 
                 base_cfg = copy.deepcopy(existing_assets.get(source_asset) or existing_assets.get(program_name) or default_asset_config())
+                base_cfg["ctrader_symbol"] = ctrader_symbol
                 new_assets[program_name] = base_cfg
                 if source_asset:
                     renamed_assets[source_asset] = program_name
